@@ -1,0 +1,34 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+*.Rproj.user
+
+# Output files
+*.csv
+*.png
+*.pdf
+output_csv_files/
+data/
+datasets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# R environment
+renv/
+.Rprofile
+
+# Logs
+*.log
+logs/
+
